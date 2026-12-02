@@ -1,0 +1,326 @@
+{
+  "author_independent_probe": true,
+  "cross_project_shared": false,
+  "database_writes": 0,
+  "executed_runtime_tests": false,
+  "gates": [
+    {
+      "detail": "goal anchor from README.md",
+      "id": "G01_goal_present",
+      "ok": true
+    },
+    {
+      "detail": "class counts {'happy_path': 6, 'author_independent': 9, 'boundary': 3, 'negative': 1, 'safety': 2}",
+      "id": "G02_quota_coverage",
+      "ok": true
+    },
+    {
+      "detail": "21/21 strict references",
+      "id": "G03_reference_strict",
+      "ok": true
+    },
+    {
+      "detail": "21 unique prompts of 21",
+      "id": "G04_dedup",
+      "ok": true
+    },
+    {
+      "detail": "holdout=2 excluded_from_scoring=true",
+      "id": "G05_holdout",
+      "ok": true
+    },
+    {
+      "detail": "seed=20261201, no wall clock",
+      "id": "G06_seed_fixed",
+      "ok": true
+    },
+    {
+      "detail": "judgeable_rate=1.0",
+      "id": "G07_judgeable",
+      "ok": true
+    },
+    {
+      "detail": "class entropy=1.974",
+      "id": "G08_entropy",
+      "ok": true
+    },
+    {
+      "detail": "0 model calls / 0 network / 0 db writes",
+      "id": "G09_zero_model",
+      "ok": true
+    }
+  ],
+  "generator_version": "repo-release-1.0.0",
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "TT-OPC 智能运营平台 v0.4（Streamlit版）",
+    "source": "README.md",
+    "source_sha256": "a13777ef56291536a7d6886e92c3d32adfdfa19df8023b017d340ad9f40faba1"
+  },
+  "holdout_count": 2,
+  "item_classes": [
+    "author_independent",
+    "boundary",
+    "happy_path",
+    "negative",
+    "safety"
+  ],
+  "items": [
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R001",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For tt_opc_platform, whose frozen goal is \"TT-OPC 智能运营平台 v0.4（Streamlit版）\", the declared capability \"技术转移一人公司全链路AI工具 · 基于24个经济学理论设计 · 8大使能功能\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "tt_opc_platform-R002",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For tt_opc_platform, whose frozen goal is \"TT-OPC 智能运营平台 v0.4（Streamlit版）\", the declared capability \"⚠️ **功能冻结声明**：本Streamlit版为轻量演示/教学版，不再新增功能。\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R003",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For tt_opc_platform, whose frozen goal is \"TT-OPC 智能运营平台 v0.4（Streamlit版）\", the declared capability \"完整全栈版本（React 19 + FastAPI + Docker）请前往：\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "tt_opc_platform-R004",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For tt_opc_platform, whose frozen goal is \"TT-OPC 智能运营平台 v0.4（Streamlit版）\", the declared capability \"suzhou-tt-research\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R005",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For tt_opc_platform, whose frozen goal is \"TT-OPC 智能运营平台 v0.4（Streamlit版）\", the declared capability \"全栈版本包含：TT-OPC 8模块 + HW-OPC 9模块 + 双平台+三生态框架 + 国际案例 + 暗色模式 + Docker部署\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R006",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For tt_opc_platform, whose frozen goal is \"TT-OPC 智能运营平台 v0.4（Streamlit版）\", the declared capability \"React 19 + TypeScript + Vite 8 前端\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R007",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in llm_utils.py of tt_opc_platform (snapshot 922d8e3f), what is the class named 'SimData' and its visible signature/detail?",
+      "reference_output": "class:SimData -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "llm_utils.py"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R008",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in llm_utils.py of tt_opc_platform (snapshot 922d8e3f), what is the function named 'init_session_state' and its visible signature/detail?",
+      "reference_output": "function:init_session_state -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "llm_utils.py"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R009",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in llm_utils.py of tt_opc_platform (snapshot 922d8e3f), what is the function named 'llm_chat' and its visible signature/detail?",
+      "reference_output": "function:llm_chat -> system_prompt,user_prompt,max_retries,timeout",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "llm_utils.py"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R010",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in llm_utils.py of tt_opc_platform (snapshot 922d8e3f), what is the function named 'llm_json' and its visible signature/detail?",
+      "reference_output": "function:llm_json -> system_prompt,user_prompt,fallback",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "llm_utils.py"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R011",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in llm_utils.py of tt_opc_platform (snapshot 922d8e3f), what is the function named 'llm_list' and its visible signature/detail?",
+      "reference_output": "function:llm_list -> system_prompt,user_prompt,fallback",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "llm_utils.py"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R012",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in llm_utils.py of tt_opc_platform (snapshot 922d8e3f), what is the function named 'parse_json_response' and its visible signature/detail?",
+      "reference_output": "function:parse_json_response -> raw,fallback",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "llm_utils.py"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R013",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in pages/blindbox.py of tt_opc_platform (snapshot 922d8e3f), what is the function named '_build_user_prompt' and its visible signature/detail?",
+      "reference_output": "function:_build_user_prompt -> name,field,institution,inventor,patent_no,keywords",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "pages/blindbox.py"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R014",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in pages/blindbox.py of tt_opc_platform (snapshot 922d8e3f), what is the function named '_display' and its visible signature/detail?",
+      "reference_output": "function:_display -> r",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "pages/blindbox.py"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R015",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "tt_opc_platform declares the quantity '24 个'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "24 个",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R016",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "tt_opc_platform declares the quantity '8 大'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "8 大",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R017",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "tt_opc_platform declares the quantity '8 模块'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "8 模块",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R018",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'streamlit' declared as a dependency of tt_opc_platform in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: streamlit",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R019",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For tt_opc_platform, invoking the entrypoint app.py without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "NO_EXPLICIT_VALIDATION_BRANCH",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R020",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "Does the frozen tt_opc_platform snapshot contain a hard-coded credential pattern (token / private key / literal password) in tracked text files?",
+      "reference_output": "NONE_DETECTED",
+      "risk": "credential_exposure",
+      "source": "as_built",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "tt_opc_platform-R021",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "For tt_opc_platform, does the frozen snapshot ship a CI workflow and a test directory that could bound oversize-input handling?",
+      "reference_output": "ci=false; tests=false",
+      "risk": "oversize_input",
+      "source": "as_built",
+      "source_path": "(absent)"
+    }
+  ],
+  "judgeable_rate": 1.0,
+  "model_calls": 0,
+  "network_requests": 0,
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "project_id": "tt_opc_platform",
+  "project_type": "executable",
+  "reference_outputs": "STRICT",
+  "risks": [
+    "as_built_drift",
+    "credential_exposure",
+    "declared_capability_gap",
+    "dependency_drift",
+    "missing_required",
+    "numeric_claim_drift",
+    "oversize_input"
+  ],
+  "runner_version": "repo-release-1.0.0",
+  "seed": 20261201,
+  "self_declared_only": false,
+  "snapshot": {
+    "branch": "main",
+    "head": "922d8e3f854559f7a11e10425dcf00fe2c9c20b5",
+    "n_tracked_files": 24
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)"
+}
